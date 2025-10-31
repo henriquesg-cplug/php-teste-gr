@@ -2,11 +2,9 @@
 
 ## Objetivo
 
-Desenvolver uma API REST robusta e escalável utilizando Laravel, para gerenciar um módulo de controle de estoque e vendas para um ERP. Este teste avalia a capacidade do candidato de tomar **decisões arquiteturais**, resolver problemas de desempenho, escalabilidade e concorrência, além de documentar e justificar suas escolhas técnicas.
+Desenvolver uma API REST robusta e escalável utilizando Laravel, para gerenciar um módulo de controle de estoque e vendas para um ERP. Este teste avalia a capacidade de tomar **decisões arquiteturais**, resolver problemas de desempenho, escalabilidade e concorrência, além de documentar e justificar suas escolhas técnicas.
 
-## Diferencial deste Teste
-
-Ao contrário do teste de nível Sênior, **você será responsável por definir toda a arquitetura da solução**, incluindo:
+**Você será responsável por definir toda a arquitetura da solução**, incluindo:
 - Modelagem do banco de dados
 - Estrutura de camadas (Controllers, Services, Repositories, DTOs, etc.)
 - Padrões de design aplicados
@@ -21,18 +19,6 @@ Ao contrário do teste de nível Sênior, **você será responsável por definir
 - Testes unitários e de integração com PHPUnit
 - **Conhecimento em filas (queues), cache, otimização de queries (N+1), concorrência e tarefas agendadas (cron jobs)**
 - Docker (opcional, mas recomendado)
-
-## Requisitos de Performance
-
-Sua aplicação será testada com **10.000 vendas** no banco. Os seguintes requisitos de performance devem ser atendidos:
-
-- **Listagem de estoque:** < 500ms
-- **Consulta de venda específica:** < 300ms
-- **Relatório de vendas (sem filtros):** < 2s
-- **Relatório de vendas (com filtros):** < 2s
-- **Criação de venda:** Resposta imediata (processamento assíncrono)
-
-**Importante:** Queries lentas (N+1, missing indexes) resultarão em penalização na avaliação.
 
 ## Funcionalidades e Regras de Negócio
 
